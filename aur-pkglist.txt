@@ -5,6 +5,6 @@ python-holidays
 python-jalali-core
 python-jdatetime
 python-korean_lunar_calendar
+python-lightgbm-cpu-only
 python-nspektr
 yay
-yay-debug
