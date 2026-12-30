@@ -1,6 +1,5 @@
 base
 base-devel
-calcure
 clang
 cmatrix
 ex-vi-compat
@@ -14,20 +13,6 @@ neovim
 npm
 openssh
 pixiewps
-python-convertdate
-python-hijridate
-python-holidays
-python-jalali-core
-python-jdatetime
-python-korean_lunar_calendar
-python-lightgbm-cpu-only
-python-lsp-server
-python-matplotlib
-python-nspektr
-python-pandas
-python-pip
-python-pipx
-python-scikit-learn
 reaver
 reflector
 ripgrep
@@ -38,6 +23,5 @@ trash-cli
 unzip
 uv
 wget
-yay
 zsh
 zsh-syntax-highlighting
